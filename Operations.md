@@ -1,5 +1,4 @@
-# Operations
-## Authentication and Authorization
+# Authentication and Authorization
 **Base route: `api/v1/auth/`**
 
 Contains operations to register and authenticate users, returning the token to be passed every request on *Authorization* header.
@@ -13,7 +12,7 @@ To help testing the API, there are endpoints that helps creating and authenticat
 | Quick Registration | Registers a new user with randomly generated data, with the choosen Roles assigned, authenticating afterwards. Consuming an external API to get random data. Resets all default Users and Roles upon usage | /api/v1/auth/register/testAccount | POST |
 | Quick Authentication | Authenticates to the choosen premade user account. Resets all default Users and Roles upon usage | /api/v1/auth/authenticate/testAccount/{user} | POST |
 
-## Product
+# Product
 **Base route: `api/v1/products/`**
 
 CRUD operations with the products registered. 
@@ -27,24 +26,8 @@ When creating a new Product, a Product Stock is created to it. Same goes for del
 | Update product | Changes a product entry data | /api/v1/products/{id} | PUT |
 | Delete product | Deletes a product and it's product stock data | /api/v1/products/{id} | DELETE |
 
-## Role
-**Base route: `api/v1/roles/`**
 
-Operations about roles. 
-
-| Operation | Description | URI | Method |
-| --- | --- | --- | --- |
-| Get all roles | Finds all roles. You can add parameters on the query string to filter the results:<ul><li>Name : `Name` must contain this string</li><li>UserId : select only roles assigned to this user (can be used multiple times on the same query string)</li></ul>Result is paginated. Also accepts [Pagination query string parameters](#pagination)| /api/v1/roles | GET |
-| Create a new role | Create a new role that can be assigned. New roles don't give any extra authorizations | /api/v1/roles | POST |
-| Get role by Id | Finds a role by Id | /api/v1/roles/{id} | GET |
-| Get role by Name | Finds a role by its *exact* name (case-insensitive) | /api/v1/roles/{roleName} | GET |
-| Update product | Changes a product entry data | /api/v1/products/{id} | PUT |
-| Delete role | Deletes a role | /api/v1/roles/{id} | DELETE |
-
-To add and remove roles from an user, see []
-
-
-## Stock
+# Stock
 **Base route: `api/v1/stock/`**
 
 Stock related operations. 
@@ -59,7 +42,25 @@ Stock related operations.
 | Remove quantity to product stock | Use to remove a quantity of a product on stock. | /api/v1/stock/{id}/remove/{quantity} | PUT |
 
 
-## User
+# Role
+**Base route: `api/v1/roles/`**
+
+Operations about roles. 
+
+| Operation | Description | URI | Method |
+| --- | --- | --- | --- |
+| Get all roles | Finds all roles. You can add parameters on the query string to filter the results:<ul><li>Name : `Name` must contain this string</li><li>UserId : select only roles assigned to this user (can be used multiple times on the same query string)</li></ul>Result is paginated. Also accepts [Pagination query string parameters](#pagination)| /api/v1/roles | GET |
+| Create a new role | Create a new role that can be assigned. New roles don't give any extra authorizations | /api/v1/roles | POST |
+| Get role by Id | Finds a role by Id | /api/v1/roles/{id} | GET |
+| Get role by Name | Finds a role by its *exact* name (case-insensitive) | /api/v1/roles/{roleName} | GET |
+| Update product | Changes a product entry data | /api/v1/products/{id} | PUT |
+| Delete role | Deletes a role | /api/v1/roles/{id} | DELETE |
+
+To add and remove roles from an user, see [Assign/remove role from user](#user)
+
+
+
+# User
 **Base route: `api/v1/users/`**
 
 Operations about users data. For registration and authentication, see [Authentication and Authorization](#authentication-and-authorization).
@@ -75,16 +76,3 @@ Operations about users data. For registration and authentication, see [Authentic
 | Change current user password | Change currently authenticated user password. | /api/v1/users/current/password | PUT |
 | Assign role to user | Assigns an user to a role | /api/v1/users/{id}/roles/add/{roleId} | PUT |
 | Remove role to user | Dismiss an user from a role | /api/v1/users/{id}/roles/remove/{roleId} | PUT |
-
-## Pagination 
-Results that can return multiple data are paginated. For that you must include on the URI query string parameters you want for pagination.
-- PageNumber : the page number shown from the paginated result
-- PageSize : quantity of items each page have. Default is 10, caps at 50.
-
-Paginated results have a header `X-Pagination`, with metadata about the query.
-- TotalCount : total number of items
-- PageSize : item quantity per page
-- CurrentPage : page number
-- TotalPages : total number of pages
-- HasNext : `true` if the result has a next page, `false` if it doesn't
-- HasPrevious : `true` if the result has a previous page, `false` if it doesn't
