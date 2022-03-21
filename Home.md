@@ -5,7 +5,7 @@
 - [Other remarks](#other-remarks)
 ## [Setup with Docker containers](https://github.com/ThiagoBerrutti/store-manager/wiki/Setup-with-Docker-containers)
 - [With docker compose](https://github.com/ThiagoBerrutti/store-manager/wiki/Setup-with-Docker-containers#with-docker-compose)
-- [With ready-to-use shell scripts](https://github.com/ThiagoBerrutti/store-manager/wiki/Setup-with-Docker-containers#running-premade-shell-scripts)
+- [With ready-to-use shell scripts](https://github.com/ThiagoBerrutti/store-manager/wiki/Setup-with-Docker-containers#running-ready-to-use-shell-scripts)
 - [From the source code](https://github.com/ThiagoBerrutti/store-manager/wiki/Setup-with-Docker-containers#running-from-source-code)
 ## [API](#api)
 - [What it does](#what-it-does)
