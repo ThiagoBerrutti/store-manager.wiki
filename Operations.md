@@ -56,7 +56,7 @@ Operations about roles.
 | Update product | Changes a product entry data | /api/v1/products/{id} | PUT |
 | Delete role | Deletes a role | /api/v1/roles/{id} | DELETE |
 
-To add and remove roles from an user, see [Assign/remove role from user](#user)
+To add and remove roles from an user, see [Assign/remove role from user] operation(#user)
 
 
 
