@@ -1,16 +1,16 @@
-## Setup with Docker containers
-- [With docker compose](#with-docker-compose)
-- [With ready-to-use shell scripts](#running-premade-shell-scripts)
-- [From the source code](#running-from-source-code)
+## Navigation
+» [With docker compose](#with-docker-compose) \
+» [With ready-to-use shell scripts](#running-premade-shell-scripts) \
+» [From the source code](#running-from-source-code) 
 
-### Prerequisites
+## Prerequisites
 
 This project was fully developed and runs online using Docker containers. To test it on your local machine, make sure to have [Docker installed](https://docs.docker.com/get-docker/).
 
 >Note: for this project, the **SQLServer** container runs on port *1401* and the **API** container on port *5000*. Make sure both ports are not being used before creating the containers.
 
 
-### With docker compose
+## With docker compose
 
 1. on terminal, go to project root folder, where the file **`docker-compose.yaml`** is
 3. enter the command 
@@ -20,7 +20,7 @@ This project was fully developed and runs online using Docker containers. To tes
 4. wait for the containers to finish loading
 5. go to http://localhost:5000/swagger/index.html, should work
 
-### Running ready-to-use shell scripts
+## Running ready-to-use shell scripts
 
 To make easier to run the project, there are some premade shell scripts that pull and runs the containers
 1. from the root folder, enter the folder './setup'
@@ -32,7 +32,7 @@ To make easier to run the project, there are some premade shell scripts that pul
 4. go to http://localhost:5000/swagger/index.html, should work  
 
 
-### Running from source code
+## Running from source code
 
 1. run the SQLServer container using **one of the following methods**:
 	- from premade shell scripts:
