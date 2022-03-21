@@ -3,7 +3,7 @@
 - [Technologies used](#technologies-used)
 - [Architecture remarks](#architecture-remarks)
 - [Other remarks](#other-remarks)
-## [Setup with Docker containers](#https://github.com/ThiagoBerrutti/store-manager/wiki/Setup-with-Docker-containers)
+## [Setup with Docker containers](#Setup-with-Docker-containers)
 - [With docker compose](#with-docker-compose)
 - [With ready-to-use shell scripts](#running-premade-shell-scripts)
 - [From the source code](#running-from-source-code)
