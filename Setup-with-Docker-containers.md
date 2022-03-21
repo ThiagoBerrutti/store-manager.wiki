@@ -1,6 +1,6 @@
 ## Navigation
 » [With docker compose](#with-docker-compose) \
-» [With ready-to-use shell scripts](#running-premade-shell-scripts) \
+» [With ready-to-use shell scripts](#running-ready-to-use-shell-scripts) \
 » [From the source code](#running-from-source-code) 
 
 ## Prerequisites
