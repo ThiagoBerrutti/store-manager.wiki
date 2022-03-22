@@ -46,7 +46,7 @@ Default password is ***`"test"`***
 
 All data is randomized.
 
-## [Quick authentication endpoint]
+## Quick authentication endpoint
 
 To test for different authorization levels, use the endpoint `/api/v1/auth/authenticate/testAccount/{user}`.
 Change `{user}` with the [default user Id](#default-users) you want to authenticate. Example:
