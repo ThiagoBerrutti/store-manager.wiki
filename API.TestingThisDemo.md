@@ -43,6 +43,7 @@ To register an user with roles assigned, add one of the [default roles](#roles) 
 > Registering a new user with the roles *'Administrator'* and *'Manager'* assigned:  `/api/v1/auth/register/testAccount?roleId=1&roleId=2`
 
 Default password is ***`"test"`***
+
 All data is randomized.
 
 ### Quick authentication endpoint
