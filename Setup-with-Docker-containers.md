@@ -39,7 +39,7 @@ To make easier to run the project, there are some premade shell scripts that pul
 		- from the root folder, enter folder `'./setup'`
 		- execute the file **`2-docker-sqlserver.sh`**						
 	-  from terminal command line:
-		1. On the terminal, enter the command: 
+		- on the terminal, enter the command: 
 		```sh
 		docker run -d -p 1401:1433 --name sqlserver -e ACCEPT_EULA=Y -e SA_PASSWORD=1q2w3e4r@#$ mcr.microsoft.com/mssql/server:latest
 		```
