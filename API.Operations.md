@@ -1,10 +1,3 @@
-## Navigation 
-- [Authentication and Authorization](#authentication-and-authorization)
-- [Products](#products)
-- [Stock](#stock)
-- [Roles](#roles)
-- [Users](#users)
-
 ## Authentication and Authorization
 **Base route: `api/v1/auth/`**
 
