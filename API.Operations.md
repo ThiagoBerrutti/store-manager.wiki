@@ -1,4 +1,11 @@
-# Authentication and Authorization
+## Navigation 
+- [Authentication and Authorization(#authentication-and-authorization)
+- [Products](#products)
+- [Stock](#stock)
+- [Roles](#roles)
+- [Users](#users)
+
+## Authentication and Authorization
 **Base route: `api/v1/auth/`**
 
 Contains operations to register and authenticate users, returning the token to be passed every request on *Authorization* header.
@@ -12,7 +19,7 @@ To help testing the API, there are endpoints that helps creating and authenticat
 | Quick Registration | Registers a new user with randomly generated data, with the choosen Roles assigned, authenticating afterwards. Consuming an external API to get random data. Resets all default Users and Roles upon usage | /api/v1/auth/register/testAccount | POST |
 | Quick Authentication | Authenticates to the choosen premade user account. Resets all default Users and Roles upon usage | /api/v1/auth/authenticate/testAccount/{user} | POST |
 
-# Products
+## Products
 **Base route: `api/v1/products/`**
 
 CRUD operations with the products registered. 
@@ -27,7 +34,7 @@ When creating a new Product, a Product Stock is created to it. Same goes for del
 | Delete product | Deletes a product and it's product stock data | /api/v1/products/{id} | DELETE |
 
 
-# Stocks
+## Stock
 **Base route: `api/v1/stock/`**
 
 Stock related operations. 
@@ -42,7 +49,7 @@ Stock related operations.
 | Remove quantity to product stock | Use to remove a quantity of a product on stock. | /api/v1/stock/{id}/remove/{quantity} | PUT |
 
 
-# Roles
+## Roles
 **Base route: `api/v1/roles/`**
 
 Operations about roles. 
@@ -60,7 +67,7 @@ To add and remove roles from an user, see [Assign/remove role from user] operati
 
 
 
-# Users
+## Users
 **Base route: `api/v1/users/`**
 
 Operations about users data. For registration and authentication, see [Authentication and Authorization](#authentication-and-authorization).
