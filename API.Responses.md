@@ -1,7 +1,7 @@
 ### Navigation
 - [Special responses](#special-responses)
-- [Pagination](#pagination)
-- [Error responses](#error-responses)
+    - [Pagination](#pagination)
+    - [Error responses](#error-responses)
 
 ## Special responses
 In addition to the expected success response, there are two more responses you can find:
