@@ -4,7 +4,7 @@
 	- [Product stock](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Entities#product-stock)
 	- [Role](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Entities#role)
 	- [User](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Entities#user)
-- [Operations](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations
+- [Operations](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations)
 	- [Authentication and Authorization](#authentication-and-authorization)
 	- [Products](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations#products)
 	- [Stock](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations#stock)
