@@ -26,22 +26,3 @@ Other roles can be created and assigned, although custom authorization for this 
 ### User
 Represents an registered user. Each user have an unique ID and an unique username. Contains it's personal data, password and roles assigned. 
 When assigned to roles, an authenticated user also gains authorization to endpoints of the API accordingly.
-
-## Test users
-To help testing, there are five 'default' *users* available. Those can be freely edited and removed, because their data is reset everytime you use [Quick registering or Quick authentication](#authentication-and-authorization).
-
-Authenticating to these users from the normal auth endpoint does not reset their data.
-
-Test users have only one role assigned to them.
-
-| Username | Password | Role assigned | User Id |
-|:--- |:--- |:--- |:--- |
-| admin | admin | Administrator | 1 |
-| manager | manager | Manager | 2 |
-| stock | stock | Stock | 3 |
-| seller | seller | Seller | 4 |
-| public | public | *no role* | 5 |
-
-> TIP: make testing quicker by using the auth endpoints for [Quick registering](#authentication-and-authorization) and [Quick authentication](#authentication-and-authorization) to authenticate to the test users.
-
-> All test users and the [default roles](#role) are reset upon authentication to a test user. 
