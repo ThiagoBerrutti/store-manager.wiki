@@ -1,11 +1,8 @@
-### Navigation 
-- [With docker compose](#with-docker-compose) 
-- [With ready-to-use shell scripts](#running-ready-to-use-shell-scripts) 
-- [Running from the source code](#running-from-source-code)
-
 ## Prerequisites
 
-This project was fully developed and runs online using Docker containers. To test it on your local machine, make sure to have [Docker installed](https://docs.docker.com/get-docker/).
+This project was fully developed, tested and runs online using Docker containers. 
+
+To test it on your local machine, make sure to have [Docker installed](https://docs.docker.com/get-docker/).
 
 >Note: for this project, the **SQLServer** container runs on port *1401* and the **API** container on port *5000*. Make sure both ports are not being used before creating the containers.
 
