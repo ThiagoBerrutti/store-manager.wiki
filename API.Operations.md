@@ -1,5 +1,5 @@
 ## Navigation 
-- [Authentication and Authorization(#authentication-and-authorization)
+- [Authentication and Authorization](#authentication-and-authorization)
 - [Products](#products)
 - [Stock](#stock)
 - [Roles](#roles)
