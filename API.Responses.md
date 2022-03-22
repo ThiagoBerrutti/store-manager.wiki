@@ -1,4 +1,4 @@
-## Navigation
+### Navigation
 - [Special responses](#special-responses)
 - [Pagination](#pagination)
 - [Error responses](#error-responses)
