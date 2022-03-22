@@ -1,12 +1,14 @@
 ## Navigation
-- [Default users](#default-users)
-- [Default roles](#default-roles)
-- [Quick registration endpoint](#)
-- [Quick authentication endpoint](#)
-- [Auto-reset default users](#)
+- [Default data](#default-data)
+    - [Default users](#users)
+    - [Default roles](#roles)
+- [Quick registration endpoint](#quick-registration-endpoint)
+- [Quick authentication endpoint](#quick-authentication-endpoint)
+    - [Auto-reset default users](#auto-reset-default-users)
 
-## Default users
-There are five *default users* available, with one role already assigned to it:
+## Default data
+### Users
+There are five *default users* available, with one role assigned to it beforehand:
 
 | Username | Password | Role assigned | User Id |
 |:--- |:--- |:--- |:--- |
@@ -22,7 +24,7 @@ Default users can be *freely edited or deleted*. Don't worry about editing or de
 
 
 
-## Default roles
+### Default roles
 There are four roles with different levels of authorization:
 | Id | Role name|
 | --- | --- |
@@ -44,13 +46,13 @@ Default password is ***`"test"`***
 
 All data is randomized.
 
-## [Quick authentication endpoint](#)
+## [Quick authentication endpoint]
 
 To test for different authorization levels, use the endpoint `/api/v1/auth/authenticate/testAccount/{user}`.
 Change `{user}` with the [default user Id](#default-users) you want to authenticate. Example:
 > Authenticating to the default user 'Manager': `http://localhost:5000/api/v1/auth/authenticate/testAccount/2`
 
-### [Auto-reset] 
+### [Auto-reset default users] 
 Don't worry about editing or deleting the test users. Using this endpoint [resets all default users data](#auto-reset) before authenticating.
 
 Authenticating from the normal endpoint does not resets data.
