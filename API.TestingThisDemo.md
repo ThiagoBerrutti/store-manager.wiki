@@ -1,37 +1,12 @@
 ## Navigation
-- [Default data](#default-data)
-    - [Default users](#users)
-    - [Default roles](#roles)
 - [Quick operations](#quick-operations)
-    - [Quick registration endpoint](#quick-registration-endpoint)
-    - [Quick authentication endpoint](#quick-authentication-endpoint)
+    - [Quick registration](#quick-registration-endpoint)
+    - [Quick authentication](#quick-authentication-endpoint)
         - [Auto-reset default users](#auto-reset-default-users)
+- [Default data](#default-data)
+    - [Users](#users)
+    - [Roles](#roles)
 
-## Default data
-### Users
-There are five *default users* available, with one role assigned to it beforehand:
-
-| Username | Password | Role assigned | User Id |
-|:--- |:--- |:--- |:--- |
-| admin | admin | Administrator | 1 |
-| manager | manager | Manager | 2 |
-| stock | stock | Stock | 3 |
-| seller | seller | Seller | 4 |
-| public | public | *no role* | 5 |
-
-Default users can be *freely edited or deleted*. Don't worry about editing or deleting the test users: they are [auto-reset](#) when using [Quick authentication endpoint](#). 
-
-
-### Roles
-There are four roles with different levels of authorization:
-| Id | Role name|
-| --- | --- |
-| 1 | Administrator |
-| 2 | Manager |
-| 3 | Stock |
-| 4 | Seller |
-
-Each of these roles give access to a different collection of operations. 
 
 ## Quick operations
 Make testing this API quicker by using these auth endpoints for registering and authenticating
@@ -56,3 +31,30 @@ Change `{user}` with the [default user Id](#users) you want to authenticate. Exa
 Don't worry about editing or deleting the test users. Using this endpoint [resets all default users data](#auto-reset) before authenticating.
 
 Authenticating from the normal endpoint does not resets data.
+
+## Default data
+### Users
+There are five 'default' *users* with roles assigned beforehand. Don't be worry when editing or deleting the test users: they are [reset](#auto-reset-default-users) everytime you use [Quick authentication endpoint](#quick-authentication-endpoint).
+
+Authenticating to these users from the normal auth endpoint does not reset their data.
+
+| Username | Password | Role assigned | User Id |
+|:--- |:--- |:--- |:--- |
+| admin | admin | Administrator | 1 |
+| manager | manager | Manager | 2 |
+| stock | stock | Stock | 3 |
+| seller | seller | Seller | 4 |
+| public | public | *no role* | 5 |
+
+
+### Roles
+There are four roles with different levels of authorization:
+| Id | Role name|
+| --- | --- |
+| 1 | Administrator |
+| 2 | Manager |
+| 3 | Stock |
+| 4 | Seller |
+
+Each of these roles give access to a different collection of operations. 
+
