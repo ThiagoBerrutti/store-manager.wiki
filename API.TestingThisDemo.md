@@ -48,3 +48,5 @@ There are four roles with different levels of authorization:
 
 Each of these roles give access to a different collection of operations. 
 
+These roles ***cannot be deleted***
+
