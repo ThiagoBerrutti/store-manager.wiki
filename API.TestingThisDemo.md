@@ -1,13 +1,3 @@
-## Navigation
-- [Quick operations](#quick-operations)
-    - [Quick registration](#quick-registration-endpoint)
-    - [Quick authentication](#quick-authentication-endpoint)
-        - [Auto-reset default users](#auto-reset-default-users)
-- [Default data](#default-data)
-    - [Users](#users)
-    - [Roles](#roles)
-
-
 ## Quick operations
 Make testing this API quicker by using these auth endpoints for registering and authenticating
 ### Quick registration endpoint
