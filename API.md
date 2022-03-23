@@ -3,16 +3,14 @@
     - [Product stock](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Entities#product-stock)
     - [Role](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Entities#role)
     - [User](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Entities#user)
+
 - [Operations](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations)
     - [Authentication and Authorization](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations#authentication-and-authorization)
     - [Products](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations#products)
     - [Stock](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations#stock)
     - [Roles](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations#roles)
     - [Users](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations#users)
-- [Responses](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses)
-    - [Special responses](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses#special-responses)  
-	- [Pagination](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses#pagination)
-	- [Error responses](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses#error-responses)
+
 - [Quick testing](https://github.com/ThiagoBerrutti/store-manager/wiki/API.QuickTesting)
     - [Quick operations](https://github.com/ThiagoBerrutti/store-manager/wiki/API.QuickTesting#quick-operations)
         - [Quick registration endpoint](https://github.com/ThiagoBerrutti/store-manager/wiki/API.QuickTesting#quick-registration-endpoint)
@@ -21,3 +19,8 @@
     - [Default data](https://github.com/ThiagoBerrutti/store-manager/wiki/API.QuickTesting#default-data)
     - [Users](https://github.com/ThiagoBerrutti/store-manager/wiki/API.QuickTesting#users)
     - [Roles](https://github.com/ThiagoBerrutti/store-manager/wiki/API.QuickTesting#roles)
+
+- [Responses](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses)
+    - [Special responses](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses#special-responses)  
+	- [Pagination](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses#pagination)
+	- [Error responses](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses#error-responses)
