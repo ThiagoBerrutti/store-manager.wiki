@@ -9,7 +9,7 @@
     - [Stock](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations#stock)
     - [Roles](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations#roles)
     - [Users](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Operations#users)
-- [Responses](#responses)
+- [Responses](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses)
     - [Special responses](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses#special-responses)  
 	- [Pagination](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses#pagination)
 	- [Error responses](https://github.com/ThiagoBerrutti/store-manager/wiki/API.Responses#error-responses)
