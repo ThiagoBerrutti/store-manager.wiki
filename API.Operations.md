@@ -72,7 +72,7 @@ Operations about users data. For registration and authentication, see [Authentic
 | Update user | Edit an user data | /api/v1/users | PUT |
 | Get current user | Finds currently authenticated user *detailed* data | /api/v1/users/current | GET |
 | Forced change user password | For Administrators use only. Forcefully changes an user password. | /api/v1/users/{id}/password | PUT |
-| Forced reset user password | For Administrators use only. Forcefully resets or change an user password. | /api/v1/users/{id}/password | DELETE |
+| Forced reset user password | For Administrators use only. Forcefully resets or change an user password. | /api/v1/users/{id}/password/reset | PUT |
 | Change current user password | Change currently authenticated user password. | /api/v1/users/current/password | PUT |
 | Assign role to user | Assigns an user to a role | /api/v1/users/{id}/roles/add/{roleId} | PUT |
 | Remove role to user | Dismiss an user from a role | /api/v1/users/{id}/roles/remove/{roleId} | PUT |
